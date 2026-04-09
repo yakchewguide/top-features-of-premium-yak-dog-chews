@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Sitemap Location
-Sitemap: https://yourwebsite.com/sitemap.xml
+Sitemap: https://yakchewguide.github.io/top-features-of-premium-yak-dog-chews/sitemap.xml
 
 # Google Bot
 User-agent: Googlebot
